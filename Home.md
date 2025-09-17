@@ -15,4 +15,8 @@ Juan Felipe Martines
 
 [[Guía de estilo de programación]]
 
+[[Funcionalidades interesantes]]
+
+[[Pantallazos]]
+
 [[Reglas de programación]]

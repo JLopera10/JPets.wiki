@@ -1,6 +1,7 @@
 # Elemento 1 - Descripcion General
 ## Logo Del Equipo
 <img width="264" height="261" alt="imagen" src="https://github.com/user-attachments/assets/55b38dff-e17b-415a-aeb5-4f07dd13f0ae" />
+
 ## ¿En que consiste el proyecto?
 - El proyecto es una tienda online dedicada a la venta de productos para mascotas, como alimentos, juguetes, accesorios y productos de cuidado. Permite a los usuarios navegar por diferentes categorías, ver detalles de los productos, agregarlos al carrito y realizar compras de manera sencilla y segura.
 ## Alcance del Proyecto

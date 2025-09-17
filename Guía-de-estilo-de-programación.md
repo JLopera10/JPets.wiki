@@ -1,28 +1,26 @@
-# Estilo General
-
-## Longitud de línea
+# Longitud de línea
 
 - Máximo 88 caracteres.
 
-## Nombres:
+# Nombres:
 
 - snake_case para funciones, variables y métodos.
 - PascalCase para clases y modelos.
 - UPPER_CASE solo para constantes.
 
-## Imports:
+# Imports:
 
 - Ordenar en bloques: librerías estándar → Django/terceros → locales.
 
-## Espaciado:
+# Espaciado:
 
 - Línea en blanco entre imports y código.
 - Dos líneas en blanco entre definiciones de funciones o clases.
 
-## Strings
+# Strings
 
 - Siempre usar las comillas dobles "" para consistencia.
 
-## Comentarios:
+# Comentarios:
 - Solo cuando sean necesario, explicando el que y el por que.
 - Evitar los comentarios muertos, si no esta asociado a ninguna parte del codigo, se borra.

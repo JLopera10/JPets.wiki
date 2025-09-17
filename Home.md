@@ -7,7 +7,7 @@ El proyecto es una tienda online dedicada a la venta de productos para mascotas,
 # Integrantes
 Juan Manuel Escobar
 Juan Manuel Lopera
-Juan Felipe Martines
+Juan Felipe Martinez
 
 # Enlaces rápidos
 

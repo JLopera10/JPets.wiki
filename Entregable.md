@@ -28,6 +28,8 @@
 
 # Elemento 3 - Diagrama de Arquitectura
 
+<img width="432" height="540" alt="image" src="https://github.com/user-attachments/assets/ee7d7c17-0abd-49bc-b729-23cf19a19d82" />
+
 # Elemento 4 - Implementacion en DJango
 
 [[Guía de estilo de programación]]
